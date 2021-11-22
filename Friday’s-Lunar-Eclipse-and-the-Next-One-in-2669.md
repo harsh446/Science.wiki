@@ -1,4 +1,4 @@
-Friday’s lunar decline wasn't visible in Greece as it passed through North America, Central and South America, as well as corridor of Australia, Europe and Asia. 
+[Lunar](https://www.sbnation.com/users/businessly123)Friday’s lunar decline wasn't visible in Greece as it passed through North America, Central and South America, as well as corridor of Australia, Europe and Asia. 
 The partial decline was the longest in 580 times. It's called a full Beaver Moon decline. 
 A partial decline occurs1.7 days before the moon reaches its loftiest point, the furthest point from its route around the Earth, which increases the duration of the decline. 
 This decline wasn't only the longest- lasting partial lunar decline of the century, but the bone with the longest duration. There won't be one like Friday’s until 2669, according to the Holcomb Observatory in Indiana,U.S.A. 
